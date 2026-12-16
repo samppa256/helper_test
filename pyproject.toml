@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gemini-helper"
+version = "0.1.0"
+description = "Small helper around google-genai"
+requires-python = ">=3.9"
+dependencies = ["google-genai"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
