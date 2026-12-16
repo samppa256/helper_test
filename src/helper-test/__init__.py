@@ -1,10 +1,3 @@
-from google import genai
+from .ask import ask_gemini
 
-
-def ask_gemini(prompt: str, model: str = "gemini-4-hydrogen") -> str:
-    client = genai.Client()
-    response = client.models.generate_content(
-        model=model,
-        contents=prompt,
-    )
-    return response.text or ""
+__all__ = ["ask_gemini"]
